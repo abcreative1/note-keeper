@@ -1,0 +1,217 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-family: "Montserrat", sans-serif;
+}
+body {
+  background: #eee;
+  padding: 0 16px;
+  background-image: url("https://www.transparenttextures.com/patterns/axiom-pattern.png");
+  min-height: 100vh;
+}
+
+header {
+  background-color: #2B2D42;
+  margin: auto -16px;
+  padding: 16px 32px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+  color: #fff;
+  font-family: "McLaren", cursive;
+  font-weight: 200;
+}
+
+footer {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}
+
+footer p {
+  color: #ccc;
+}
+
+/* --- Notes Grid --- */
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 16px 0;
+}
+
+.note {
+  background: #fff;
+  border-radius: 7px;
+  box-shadow: 0 2px 5px #ccc;
+  padding: 10px;
+  width: 240px;
+  margin: 0;
+  float: none;
+  flex-shrink: 0;
+}
+.note h1 {
+  font-size: 1.1em;
+  margin-bottom: 6px;
+}
+.note p {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.note button {
+  position: relative;
+  float: right;
+  margin-right: 10px;
+  color: #EF476F;
+  border: none;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  outline: none;
+  background-color: #00000000;
+}
+
+/* --- Form --- */
+form {
+  position: relative;
+  max-width: 480px;
+  width: 100%;
+  margin: 30px auto 20px auto;
+  background: #fff;
+  padding: 15px;
+  border-radius: 7px;
+  box-shadow: 0 1px 5px rgb(138, 137, 137);
+}
+form input,
+form textarea {
+  width: 100%;
+  border: none;
+  padding: 4px;
+  outline: none;
+  font-size: 1.2em;
+  font-family: inherit;
+  resize: none;
+}
+form .fab {
+  position: absolute;
+  right: 18px;
+  bottom: -18px;
+  background: #2B2D42;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  outline: none;
+}
+form .fab:hover {
+  background-color: #3D3F5C !important;
+}
+
+.hidden {
+  display: none;
+}
+.block {
+  display: block;
+}
+
+/* --- Responsive: tablets & small screens --- */
+@media (max-width: 768px) {
+  header {
+    padding: 14px 20px;
+    margin: auto -16px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+  }
+
+  form {
+    max-width: 100%;
+    margin: 20px auto 16px auto;
+  }
+
+  form input,
+  form textarea {
+    font-size: 1rem;
+  }
+
+  .notes-container {
+    gap: 12px;
+    padding: 12px 0;
+  }
+
+  .note {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+/* --- Responsive: phones --- */
+@media (max-width: 480px) {
+  body {
+    padding: 0 8px;
+  }
+
+  header {
+    padding: 12px 16px;
+    margin: auto -8px;
+  }
+
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  form {
+    padding: 12px;
+    margin: 16px auto 12px auto;
+  }
+
+  form input,
+  form textarea {
+    font-size: 0.95rem;
+    padding: 4px 2px;
+  }
+
+  form .fab {
+    right: 12px;
+    bottom: -18px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .notes-container {
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .note {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 8px;
+  }
+
+  .note h1 {
+    font-size: 1em;
+  }
+
+  .note p {
+    font-size: 0.95em;
+  }
+
+  footer p {
+    font-size: 0.85rem;
+  }
+}
